@@ -147,7 +147,7 @@ def generate_table(repositories):
     )
 
     lines = [
-        "| 📦 Repository | 📝 Description | 🛠️ Technologies | ⭐ Stars | 📅 Created Time | 🔄 Last Updated |",
+        "| 📦 Repository | 📝 Description | 🛠️ Technologies | ⭐ Stars | 📅 Created At | 🔄 Last Updated |",
         "|---|---|---|---:|---|---|",
     ]
 
