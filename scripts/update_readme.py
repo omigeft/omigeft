@@ -45,7 +45,7 @@ REPOSITORIES = {
         {
             "name": "RVSC Medical Image Segmentation",
             "repo": "omigeft/RVSC-Medical-Image-Segmentation",
-            "description": "Multiple approaches for completing RVSC, including UNet w/ attn, UNet++ and U2Net.",
+            "description": "Multiple approaches for RVSC, including UNet w/ attn, UNet++ and U2Net.",
             "tech": ["Python", "PyTorch"],
         },
         {
