@@ -45,19 +45,19 @@ REPOSITORIES = {
         {
             "name": "RVSC Medical Image Segmentation",
             "repo": "omigeft/RVSC-Medical-Image-Segmentation",
-            "description": "Multiple approaches for completing RVSC, including UNet with attention, UNet++ and U2Net.",
+            "description": "Multiple approaches for completing RVSC, including UNet w/ attn, UNet++ and U2Net.",
             "tech": ["Python", "PyTorch"],
         },
         {
             "name": "EterPlan",
             "repo": "omigeft/eterplan",
-            "description": "A WeChat miniprogram using Ebbinghaus's forgetting curve intelligence to help users learn and memorize.",
+            "description": "A WeChat miniprogram to help users learn and memorize.",
             "tech": ["JavaScript", "WeChat"],
         },
         {
             "name": "Network Sniffer",
             "repo": "omigeft/network-sniffer",
-            "description": "A simple network sniffer (packet capture and analysis) tool developed with PyQt5.",
+            "description": "A simple network sniffer (packet capture and analysis) tool.",
             "tech": ["Python", "Qt"],
         },
     ],
