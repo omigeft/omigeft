@@ -6,7 +6,7 @@ I am pursuing a Master's degree in Computer Technology at Northwestern Polytechn
 
 <!-- FIRST_TABLE_START -->
 
-| 📦 Repository | 📝 Description | 🛠️ Technologies | ⭐ Stars | 📅 Created Time | 🔄 Last Updated |
+| 📦 Repository | 📝 Description | 🛠️ Technologies | ⭐ Stars | 📅 Created At | 🔄 Last Updated |
 |---|---|---|---:|---|---|
 | [SwarmEQA](https://github.com/omigeft/SwarmEQA) | Official Repository of SwarmEQA: Multi-UAV Embodied Question Answering | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/> | 1 | 2026-12 | 2026-12 |
 | [Python Motion Planning](https://github.com/ai-winter/python_motion_planning) | Motion planning and Navigation of AGV/AMR: Python implementation. | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> | 1,109 | 2023-02 | 2026-09 |
@@ -35,7 +35,7 @@ I am pursuing a Master's degree in Computer Technology at Northwestern Polytechn
 
 <!-- OTHER_TABLE_START -->
 
-| 📦 Repository | 📝 Description | 🛠️ Technologies | ⭐ Stars | 📅 Created Time | 🔄 Last Updated |
+| 📦 Repository | 📝 Description | 🛠️ Technologies | ⭐ Stars | 📅 Created At | 🔄 Last Updated |
 |---|---|---|---:|---|---|
 | [AirGroundVLN](https://github.com/peakpang/AirGroundVLN) | AirGroundVLN: A Large-Scale Benchmark for Goal-Oriented Air-Ground Collaborative Vision-and-Language Navigation. | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/> | 21 | 2026-10 | 2026-11 |
 | [ROS Motion Planning](https://github.com/ai-winter/ros_motion_planning) | Motion planning and Navigation of AGV/AMR: ROS planner plugin implementation. | <img src="https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B"/> <img src="https://img.shields.io/badge/-ROS-22314E?style=flat&logo=ros"/> | 3,632 | 2023-01 | 2026-04 |
