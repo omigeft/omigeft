@@ -4,7 +4,15 @@ I am pursuing a Master's degree in Computer Technology at Northwestern Polytechn
 
 ### Repositories as the first contributor 🚀
 
-| Repository | Description | Technologies | Stars |
+<!-- FIRST_TABLE_START -->
+
+| Repository | Stars | Created Time | Last Updated |
+|---|---:|---|---|
+
+<!-- FIRST_TABLE_END -->
+
+
+<!-- | Repository | Description | Technologies | Stars |
 |---------|-------------|------------|-------|
 | [SwarmEQA](https://github.com/omigeft/SwarmEQA) | Official Repository of SwarmEQA: Multi-UAV Embodied Question Answering | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=yellow"/> | ![Stars](https://img.shields.io/github/stars/omigeft/SwarmEQA?style=social) |
 | [Python Motion Planning](https://github.com/ai-winter/python_motion_planning) | Motion planning and Navigation of AGV/AMR：Python implementation. | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> | ![Stars](https://img.shields.io/github/stars/ai-winter/python_motion_planning?style=social) |
@@ -13,15 +21,22 @@ I am pursuing a Master's degree in Computer Technology at Northwestern Polytechn
 | [Chinese Clinical Terminology Standardization Task](https://github.com/omigeft/Chinese-Clinical-Terminology-Standardization-Task) | Implementing CHIP2021-Task 3 based on LLM Ziya. | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=yellow"/> | ![Stars](https://img.shields.io/github/stars/omigeft/Chinese-Clinical-Terminology-Standardization-Task?style=social) |
 | [RVSC Medical Image Segmentation](https://github.com/omigeft/RVSC-Medical-Image-Segmentation) | Multiple approaches for completing RVSC, including UNet with attention, UNet++ and U2Net. | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=yellow"/> | ![Stars](https://img.shields.io/github/stars/omigeft/RVSC-Medical-Image-Segmentation?style=social) |
 | [EterPlan](https://github.com/omigeft/eterplan) | A WeChat miniprogram using Ebbinghaus's forgetting curve intelligence to help users learn and memorize. | <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/-WeChat-07C160?style=flat&logo=wechat&logoColor=white"/> | ![Stars](https://img.shields.io/github/stars/omigeft/eterplan?style=social) |
-| [Network Sniffer](https://github.com/omigeft/network-sniffer) | A simple network sniffer (packet capture and analysis) tool developed with PyQt5. | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> <img src="https://img.shields.io/badge/-Qt-41CD52?style=flat&logo=qt&logoColor=white"/> | ![Stars](https://img.shields.io/github/stars/omigeft/network-sniffer?style=social) |
+| [Network Sniffer](https://github.com/omigeft/network-sniffer) | A simple network sniffer (packet capture and analysis) tool developed with PyQt5. | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> <img src="https://img.shields.io/badge/-Qt-41CD52?style=flat&logo=qt&logoColor=white"/> | ![Stars](https://img.shields.io/github/stars/omigeft/network-sniffer?style=social) | -->
 
 ### Repositories as a non-first contributor 🤝
 
-| Repository | Description | Technologies | Stars |
+<!-- OTHER_TABLE_START -->
+
+| Repository | Stars | Created Time | Last Updated |
+|---|---:|---|---|
+
+<!-- OTHER_TABLE_END -->
+
+<!-- | Repository | Description | Technologies | Stars |
 |---------|-------------|------------|-------|
 | [ROS Motion Planning](https://github.com/ai-winter/ros_motion_planning) | Motion planning and Navigation of AGV/AMR：ROS planner plugin implementation. | ![](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B) ![](https://img.shields.io/badge/-ROS-22314E?style=flat&logo=ros) | ![Stars](https://img.shields.io/github/stars/ai-winter/ros_motion_planning?style=social) |
 | [AirVLN](https://github.com/AirVLN/AirVLN) | AerialVLN: Vision-and-Language Navigation for UAVs. | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=yellow"/> | ![Stars](https://img.shields.io/github/stars/AirVLN/AirVLN?style=social) |
-| [AirGroundVLN](https://github.com/peakpang/AirGroundVLN) | AirGroundVLN: A Large-Scale Benchmark for Goal-Oriented Air-Ground Collaborative Vision-and-Language Navigation | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=yellow"/> | ![Stars](https://img.shields.io/github/stars/peakpang/AirGroundVLN?style=social) |
+| [AirGroundVLN](https://github.com/peakpang/AirGroundVLN) | AirGroundVLN: A Large-Scale Benchmark for Goal-Oriented Air-Ground Collaborative Vision-and-Language Navigation | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=yellow"/> | ![Stars](https://img.shields.io/github/stars/peakpang/AirGroundVLN?style=social) | -->
 
 I also have some more projects under development.
 
