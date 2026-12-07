@@ -102,12 +102,16 @@ def get_repo_info(repo):
     with urllib.request.urlopen(request, timeout=20) as response:
         data = json.loads(response.read().decode("utf-8"))
 
+    # Use pushed_at instead of updated_at
+    pushed_at = data.get("pushed_at")
+
     return {
         "created": data["created_at"][:7],
-        "updated": data["updated_at"][:7],
-        "updated_raw": data["updated_at"],
+        "updated": pushed_at[:7] if pushed_at else "N/A",
+        "updated_raw": pushed_at or "",
         "stars": data["stargazers_count"],
     }
+
 
 
 # Technology badges
