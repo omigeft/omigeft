@@ -8,6 +8,14 @@ I am pursuing a Master's degree in Computer Technology at Northwestern Polytechn
 
 | Repository | Stars | Created Time | Last Updated |
 |---|---:|---|---|
+| [Python Motion Planning](https://github.com/ai-winter/python_motion_planning) | ⭐ 1,109 | 2023-02 | 2026-12 |
+| [SwarmEQA](https://github.com/omigeft/SwarmEQA) | ⭐ 1 | 2026-12 | 2026-12 |
+| [ROS Motion Planning Visualizer (RMPV)](https://github.com/ai-winter/ros_motion_planning_visualizer) | ⭐ 57 | 2023-09 | 2026-11 |
+| [QT Chatroom](https://github.com/omigeft/QTChatroom) | ⭐ 37 | 2023-12 | 2026-10 |
+| [Chinese Clinical Terminology Standardization Task](https://github.com/omigeft/Chinese-Clinical-Terminology-Standardization-Task) | ⭐ 16 | 2023-11 | 2026-06 |
+| [RVSC Medical Image Segmentation](https://github.com/omigeft/RVSC-Medical-Image-Segmentation) | ⭐ 6 | 2024-01 | 2026-01 |
+| [Network Sniffer](https://github.com/omigeft/network-sniffer) | ⭐ 2 | 2024-11 | 2025-09 |
+| [EterPlan](https://github.com/omigeft/eterplan) | ⭐ 4 | 2024-01 | 2025-09 |
 
 <!-- FIRST_TABLE_END -->
 
@@ -29,6 +37,9 @@ I am pursuing a Master's degree in Computer Technology at Northwestern Polytechn
 
 | Repository | Stars | Created Time | Last Updated |
 |---|---:|---|---|
+| [AirVLN](https://github.com/AirVLN/AirVLN) | ⭐ 407 | 2023-08 | 2026-12 |
+| [ROS Motion Planning](https://github.com/ai-winter/ros_motion_planning) | ⭐ 3,632 | 2023-01 | 2026-12 |
+| [AirGroundVLN](https://github.com/peakpang/AirGroundVLN) | ⭐ 21 | 2026-10 | 2026-11 |
 
 <!-- OTHER_TABLE_END -->
 
