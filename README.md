@@ -15,7 +15,7 @@ I am pursuing a Master's degree in Computer Technology at Northwestern Polytechn
 | [Chinese Clinical Terminology Standardization Task](https://github.com/omigeft/Chinese-Clinical-Terminology-Standardization-Task) | Implementing CHIP2021-Task 3 based on LLM Ziya. | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/> | 16 | 2023-11 | 2024-12 |
 | [EterPlan](https://github.com/omigeft/eterplan) | A WeChat miniprogram to help users learn and memorize. | <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/-WeChat-07C160?style=flat&logo=wechat&logoColor=white"/> | 4 | 2024-01 | 2024-11 |
 | [QT Chatroom](https://github.com/omigeft/QTChatroom) | A desktop chatroom software implemented using QT. | <img src="https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B"/> <img src="https://img.shields.io/badge/-Qt-41CD52?style=flat&logo=qt&logoColor=white"/> | 37 | 2023-12 | 2024-05 |
-| [RVSC Medical Image Segmentation](https://github.com/omigeft/RVSC-Medical-Image-Segmentation) | Multiple approaches for completing RVSC, including UNet w/ attn, UNet++ and U2Net. | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/> | 6 | 2024-01 | 2024-01 |
+| [RVSC Medical Image Segmentation](https://github.com/omigeft/RVSC-Medical-Image-Segmentation) | Multiple approaches for RVSC, including UNet w/ attn, UNet++ and U2Net. | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/> | 6 | 2024-01 | 2024-01 |
 
 <!-- FIRST_TABLE_END -->
 
@@ -38,8 +38,8 @@ I am pursuing a Master's degree in Computer Technology at Northwestern Polytechn
 | 📦 Repository | 📝 Description | 🛠️ Tech Stack | ⭐ Stars | 📅 Created | 🔄 Updated |
 |:---|:---|:---|---:|---:|---:|
 | [AirGroundVLN](https://github.com/peakpang/AirGroundVLN) | AirGroundVLN: A Large-Scale Benchmark for Goal-Oriented Air-Ground Collaborative Vision-and-Language Navigation. | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/> | 21 | 2026-10 | 2026-11 |
-| [ROS Motion Planning](https://github.com/ai-winter/ros_motion_planning) | Motion planning and Navigation of AGV/AMR: ROS planner plugin implementation. | <img src="https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B"/> <img src="https://img.shields.io/badge/-ROS-22314E?style=flat&logo=ros"/> | 3,632 | 2023-01 | 2026-04 |
-| [AirVLN](https://github.com/AirVLN/AirVLN) | AerialVLN: Vision-and-Language Navigation for UAVs. | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/> | 407 | 2023-08 | 2026-03 |
+| [ROS Motion Planning](https://github.com/ai-winter/ros_motion_planning) | Motion planning and Navigation of AGV/AMR: ROS planner plugin implementation. | <img src="https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B"/> <img src="https://img.shields.io/badge/-ROS-22314E?style=flat&logo=ros"/> | 3,633 | 2023-01 | 2026-04 |
+| [AirVLN](https://github.com/AirVLN/AirVLN) | AerialVLN: Vision-and-Language Navigation for UAVs. | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=yellow"/> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/> | 408 | 2023-08 | 2026-03 |
 
 <!-- OTHER_TABLE_END -->
 
